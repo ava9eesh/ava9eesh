@@ -14,8 +14,8 @@
 
 ## 🧠 About Me:
 
-- 🧑‍💻 Learning **C**, **JavaScript** & **Python**
-- 🌐 Building a **Study Tracker Web App**
+- 🧑‍💻 Learning **C**, & **Python**
+- 🌐 Building nothing as of today
 - 🎮 Into tech, coding & Games
 - 🚀 Improving every single day
 - 💬 Ask me anything beginner-friendly
@@ -26,7 +26,7 @@
 ## 🚀 My Project:
 
 <p align="center">
-  <a href="https://study-tracker-avs.vercel.app">
+  <a href="https://avaneesh.xyz">
     <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Website-000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
@@ -47,7 +47,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c"/>
-  <img src="https://img.shields.io/badge/javascript-yellow?style=for-the-badge&logo=javascript"/>
   <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python"/>
   <img src="https://img.shields.io/badge/html5-orange?style=for-the-badge&logo=html5"/>
 </p>
